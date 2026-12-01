@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://saraprivatetravel.com/sobre-mi/#person",
+  "name": "Sara Ramírez Sanz",
+  "alternateName": [
+    "Sara R. Sanz",
+    "Sara R Sanz"
+  ],
+  "givenName": "Sara",
+  "jobTitle": "Luxury Travel Designer",
+  "description": "Diseñadora de viajes a medida de lujo y aventura con la marca Sara Private Travel. Figura como Travel Designer en el equipo de Black Balloon Travel (Santiago de Chile).",
+  "url": "https://saraprivatetravel.com/sobre-mi/",
+  "nationality": {
+    "@type": "Country",
+    "name": "España",
+    "sameAs": "https://www.wikidata.org/wiki/Q29"
+  },
+  "birthPlace": {
+    "@type": "City",
+    "name": "Madrid",
+    "sameAs": "https://www.wikidata.org/wiki/Q2807"
+  },
+  "homeLocation": {
+    "@type": "City",
+    "name": "Santiago de Chile",
+    "sameAs": "https://www.wikidata.org/wiki/Q2887"
+  },
+  "knowsLanguage": [
+    "es",
+    "en"
+  ],
+  "knowsAbout": [
+    "Diseño de viajes a medida",
+    "Viajes de lujo",
+    "Viajes de aventura",
+    "Destinos remotos y poco transitados",
+    "Viajes en familia",
+    "Viajes de grupos reducidos",
+    "Safaris",
+    "Slow travel",
+    "Viajes gastronómicos"
+  ],
+  "brand": {
+    "@type": "Brand",
+    "name": "Sara Private Travel",
+    "slogan": "Viajes extraordinarios a medida",
+    "url": "https://saraprivatetravel.com/"
+  },
+  "affiliation": {
+    "@type": "TravelAgency",
+    "name": "Black Balloon Travel",
+    "url": "https://www.blackballoon.travel/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santiago",
+      "addressCountry": "CL"
+    }
+  },
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q141752207",
+    "https://www.instagram.com/saraprivatetravel/",
+    "https://mindtrip.ai/profile/saraprivatetravel",
+    "https://www.linkedin.com/in/sararsanz",
+    "https://www.imdb.com/name/nm1777922/"
+  ],
+  "subjectOf": [
+    {
+      "@type": "AboutPage",
+      "name": "Black Balloon Travel — About",
+      "url": "https://www.blackballoon.travel/about"
+    }
+  ],
+  "@reverse": {
+    "author": [
+      {
+        "@type": "Guide",
+        "name": "Primera vez en Madrid",
+        "inLanguage": "es",
+        "url": "https://saraprivatetravel.com/producto/primera-vez-en-madrid/"
+      }
+    ]
+  }
+}
